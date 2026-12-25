@@ -27,3 +27,10 @@ jobs:
           git diff --cached --quiet && exit 0
           git -c user.name=0-don -c user.email=0-don@users.noreply.github.com commit -m "werkright ${TAG#v}"
           git push
+
+  test:
+    if: github.event_name == 'workflow_dispatch'
+    needs: update
+    runs-on: macos-15
+    steps:
+      - run: brew install werkright/tap/werkright && werkright --version
