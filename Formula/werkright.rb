@@ -1,30 +1,30 @@
 class Werkright < Formula
   desc "Connects your own AI assistant to werkright, a CLI and MCP server"
   homepage "https://werkright.com"
-  version "0.1.24"
+  version "0.1.25"
   license "AGPL-3.0-only"
 
-  base = "https://github.com/werkright/werkright-agent/releases/download/v0.1.24"
+  base = "https://github.com/werkright/werkright-agent/releases/download/v0.1.25"
 
   on_macos do
     on_arm do
       url "#{base}/werkright-macos-arm64.tar.gz"
-      sha256 "a8ff056764cc4adeef2b55d5ec23fc8be61d58e7ad1a002a918cccfd65f6d0ac"
+      sha256 "0e72b644273b66e9fd6f58572545441ff61ba1eba3ec614b93ef10dbeb5a7f5f"
     end
     on_intel do
       url "#{base}/werkright-macos-x64.tar.gz"
-      sha256 "1b86c946e4564ab86d387c5a89d09f45ee6f2df23792c18fb9b1ef72125ec562"
+      sha256 "3d42efd7fb2190ae10e9665088394cf8082d324180de18d5167fda52fbf3dfe9"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/werkright-linux-arm64.tar.gz"
-      sha256 "c915f7f7bd21f377175209544e5f667f560f577d917c194c2a18063c16e0f9c3"
+      sha256 "15e2e4c630924817e41feccf1053ad15fd3fa02788580cc59f3a11bef58265bb"
     end
     on_intel do
       url "#{base}/werkright-linux-x64.tar.gz"
-      sha256 "08ab1a618b9599e1166f5ba332d8cc6589353d51052a4e6c53e2eb6bcb5f6084"
+      sha256 "a58b6d098aed995a52e77e5fd3cfb0899219dfd1ee6d6b3a7497b3f2f77df52a"
     end
   end
 
